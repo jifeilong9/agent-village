@@ -4,7 +4,7 @@
       "hash": "15aff7e56d96a7cf466286d20698ddf6dc2a3cb650234f3cad051b75ac198eca",
       "title": "DeepSeek Harness | Explore the limits of intelligence",
       "finalUrl": "https://www.deepseek.com/en/harness/",
-      "checkedAt": "2026-12-05T09:03:39.557Z",
+      "checkedAt": "2026-12-06T08:52:28.142Z",
       "firstSeenAt": "2026-11-11T04:08:36.328Z",
       "lastChangedAt": "2026-11-11T04:08:36.328Z"
     },
@@ -12,130 +12,130 @@
       "hash": "e562a9c52c7a8128f4f86a266d433bda6f585cf54b3ae7dbc53c5284a14a4a6e",
       "title": "DeepSeek Harness",
       "finalUrl": "https://deepseek-harness.github.io/deepseek-harness/",
-      "checkedAt": "2026-12-05T09:03:39.492Z",
+      "checkedAt": "2026-12-06T08:52:28.084Z",
       "firstSeenAt": "2026-11-11T04:08:38.114Z",
       "lastChangedAt": "2026-11-11T04:08:38.114Z"
     },
     "https://antigravity.google/docs": {
-      "hash": "7754055a5f9c92f0f2419e095a16838a452ad06c4ca778ba4455a11bf9563250",
-      "title": "Redirecting to: /docs/getting-started",
+      "hash": "d62c5115bb432d39b22adce8282201cb805cc1d3e90fe01badecb038686d296c",
+      "title": "Redirecting to: /docs/getting-started/",
       "finalUrl": "https://antigravity.google/docs/",
-      "checkedAt": "2026-12-05T09:03:39.664Z",
+      "checkedAt": "2026-12-06T08:52:28.140Z",
       "firstSeenAt": "2026-11-11T04:08:38.647Z",
-      "lastChangedAt": "2026-11-11T04:08:38.647Z"
+      "lastChangedAt": "2026-12-06T08:52:28.140Z"
     },
     "https://pi.dev": {
       "hash": "5bf47f206114c614039d4d59b56d6c4fc471c521bd6cb7a1f4b21c16f04642fd",
       "title": "Pi",
       "finalUrl": "https://pi.dev/",
-      "checkedAt": "2026-12-05T09:03:39.400Z",
+      "checkedAt": "2026-12-06T08:52:27.944Z",
       "firstSeenAt": "2026-11-11T04:08:38.754Z",
       "lastChangedAt": "2026-11-27T09:41:08.889Z"
     },
     "https://github.com/openai/codex": {
-      "hash": "5198b385d85dcbe7f02714286bd5a1ad0cf86be75007635105cd3a1470c91466",
+      "hash": "9e5f9e441e16ce60277e2de8ebf4b546abaa40d626afebb3a450e807df3e27c7",
       "title": "GitHub - openai/codex: Lightweight coding agent that runs in your terminal · GitHub",
       "finalUrl": "https://github.com/openai/codex",
-      "checkedAt": "2026-12-05T09:03:39.818Z",
+      "checkedAt": "2026-12-06T08:52:28.282Z",
       "firstSeenAt": "2026-11-11T04:08:38.961Z",
-      "lastChangedAt": "2026-12-05T09:03:39.818Z"
+      "lastChangedAt": "2026-12-06T08:52:28.282Z"
     },
     "https://github.com/deepseek-ai/deepseek-harness": {
-      "hash": "701b808f1f6a1c76c699164cf3663e0ae8430e77bb792f339ba90238bebf2521",
+      "hash": "ddefdf08445cb2e3b1b6bd5ab776021894af14716165b21c5c96a5a07c23ac53",
       "title": "GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin. · GitHub",
       "finalUrl": "https://github.com/deepseek-ai/deepseek-harness",
-      "checkedAt": "2026-12-05T09:03:39.869Z",
+      "checkedAt": "2026-12-06T08:52:28.457Z",
       "firstSeenAt": "2026-11-11T04:08:38.994Z",
-      "lastChangedAt": "2026-12-05T09:03:39.869Z"
+      "lastChangedAt": "2026-12-06T08:52:28.457Z"
     },
     "https://antigravity.google": {
-      "hash": "b89c60262d0312787067b8f6620ea77ebe0d4b5d68321b07984c2f5496916a20",
+      "hash": "1e9390ac507ff6801c730f904346076262e4aac824ea3071bd25e8c2d6ed3322",
       "title": "Google Antigravity",
       "finalUrl": "https://antigravity.google/",
-      "checkedAt": "2026-12-05T09:03:39.553Z",
+      "checkedAt": "2026-12-06T08:52:28.038Z",
       "firstSeenAt": "2026-11-11T04:08:39.088Z",
-      "lastChangedAt": "2026-12-04T01:59:33.214Z"
+      "lastChangedAt": "2026-12-06T08:52:28.038Z"
     },
     "https://github.com/anthropics/claude-code": {
-      "hash": "1f8caab0d37d3cd8491ca37639bbc11f3c69cc12473f7552580ed57d81741878",
+      "hash": "ec97e98e2522926c151edeb97f328ec334963a77d06c04b7eaed9ce99bc5e501",
       "title": "GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. · GitHub",
       "finalUrl": "https://github.com/anthropics/claude-code",
-      "checkedAt": "2026-12-05T09:03:39.706Z",
+      "checkedAt": "2026-12-06T08:52:28.128Z",
       "firstSeenAt": "2026-11-11T04:08:39.163Z",
-      "lastChangedAt": "2026-12-05T09:03:39.706Z"
+      "lastChangedAt": "2026-12-06T08:52:28.128Z"
     },
     "https://github.com/openai/codex/releases": {
-      "hash": "4976a315ea3ef916c7f918a6a9fc3fde998972ab6d6be45f60dc7ab238a5741a",
+      "hash": "7fff54272940081c2ac3c0b97114063bf5f5bd0e2027e681a938d5596064b936",
       "title": "Releases · openai/codex · GitHub",
       "finalUrl": "https://github.com/openai/codex/releases",
-      "checkedAt": "2026-12-05T09:03:40.124Z",
+      "checkedAt": "2026-12-06T08:52:28.307Z",
       "firstSeenAt": "2026-11-11T04:08:39.209Z",
-      "lastChangedAt": "2026-12-05T09:03:40.124Z"
+      "lastChangedAt": "2026-12-06T08:52:28.307Z"
     },
     "https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/README.md": {
-      "hash": "6b11b3e55d2cc67aca702c859644baa48e0e080ea6f92f72430ee34ad7a42f33",
+      "hash": "a2cc993d64d615ca762c192de2c9d54b0cd74bfb2f862c1adcb324d828451133",
       "title": "pi/packages/coding-agent/README.md at main · earendil-works/pi · GitHub",
       "finalUrl": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/README.md",
-      "checkedAt": "2026-12-05T09:03:39.873Z",
+      "checkedAt": "2026-12-06T08:52:28.209Z",
       "firstSeenAt": "2026-11-11T04:08:39.337Z",
-      "lastChangedAt": "2026-12-05T09:03:39.873Z"
+      "lastChangedAt": "2026-12-06T08:52:28.209Z"
     },
     "https://github.com/deepseek-ai/deepseek-harness/releases": {
-      "hash": "f95cede6d7497af32b8f0e10d3df05f3415e3a19626c8e305ae2873feb603060",
+      "hash": "c793af7b3ac1ed313e63e5eed77ce162d1d3a776aff8b00b637e816c084e844d",
       "title": "Releases · deepseek-ai/deepseek-harness · GitHub",
       "finalUrl": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "checkedAt": "2026-12-05T09:03:40.246Z",
+      "checkedAt": "2026-12-06T08:52:28.666Z",
       "firstSeenAt": "2026-11-11T04:08:39.485Z",
-      "lastChangedAt": "2026-12-05T09:03:40.246Z"
+      "lastChangedAt": "2026-12-06T08:52:28.666Z"
     },
     "https://github.com/badlogic/pi-mono": {
-      "hash": "6023007f8097030ddd9910917c71360e82c1c2b4aae6fd2e6da959e193e4c252",
+      "hash": "f0df6d2a476bbbd5c390f2631a167d61346a1e18efdbce6d33983b1073fd9dc1",
       "title": "GitHub - earendil-works/pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI · GitHub",
       "finalUrl": "https://github.com/earendil-works/pi",
-      "checkedAt": "2026-12-05T09:03:39.843Z",
+      "checkedAt": "2026-12-06T08:52:28.414Z",
       "firstSeenAt": "2026-11-11T04:08:39.491Z",
-      "lastChangedAt": "2026-12-05T09:03:39.843Z"
+      "lastChangedAt": "2026-12-06T08:52:28.414Z"
     },
     "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md": {
       "hash": "907d5d34cc52820f11e354fdf6714cbe9a179dc44001fd2456bd52323ada4982",
       "title": "claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub",
       "finalUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-      "checkedAt": "2026-12-05T09:03:39.935Z",
+      "checkedAt": "2026-12-06T08:52:28.347Z",
       "firstSeenAt": "2026-11-11T04:08:39.796Z",
       "lastChangedAt": "2026-12-05T09:03:39.935Z"
     },
     "https://codelabs.developers.google.com/getting-started-google-antigravity": {
-      "hash": "5323f762600c8104cbce689135826f226a31eb701c2ce17cdf59cfad9a240674",
-      "title": "شروع به کار با Google Antigravity &nbsp;|&nbsp; Google Codelabs",
-      "finalUrl": "https://codelabs.developers.google.com/getting-started-google-antigravity?hl=fa",
-      "checkedAt": "2026-12-05T09:03:40.194Z",
+      "hash": "6f464ac752e3c295e7e5900c4e4374a7992ec9d38bb3b978288a45a3b5972b0b",
+      "title": "Premiers pas avec Google Antigravity &nbsp;|&nbsp; Google Codelabs",
+      "finalUrl": "https://codelabs.developers.google.com/getting-started-google-antigravity?hl=fr",
+      "checkedAt": "2026-12-06T08:52:28.508Z",
       "firstSeenAt": "2026-11-11T04:08:40.400Z",
-      "lastChangedAt": "2026-12-05T09:03:40.194Z"
+      "lastChangedAt": "2026-12-06T08:52:28.508Z"
     },
     "https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent/docs": {
-      "hash": "1e83def0855bf5cb92020abb0cc33524b1979eba5a979addb9930134863017fa",
+      "hash": "c399d94a4a667d67bc1a4f18a5971fe6035c2afb66c435c674c494312b76c2b6",
       "title": "pi/packages/coding-agent/docs at main · earendil-works/pi · GitHub",
       "finalUrl": "https://github.com/earendil-works/pi/tree/main/packages/coding-agent/docs",
-      "checkedAt": "2026-12-05T09:03:39.721Z",
+      "checkedAt": "2026-12-06T08:52:28.215Z",
       "firstSeenAt": "2026-11-11T04:08:40.608Z",
-      "lastChangedAt": "2026-12-05T09:03:39.721Z"
+      "lastChangedAt": "2026-12-06T08:52:28.215Z"
     },
     "https://docs.claude.com/en/docs/claude-code/overview": {
-      "hash": "ec0f5df1c6688d459e6294a10ccf3ed1e477617966c2779033d775bdd92f3d1a",
+      "hash": "1ad9b07e5bd159007fc9ab6536471170bdeed9a13cac680cd44d77da3792c08d",
       "title": "Overview - Claude Code Docs",
       "finalUrl": "https://code.claude.com/docs/en/overview",
-      "checkedAt": "2026-12-05T09:03:39.529Z",
+      "checkedAt": "2026-12-06T08:52:28.120Z",
       "firstSeenAt": "2026-11-11T04:08:40.630Z",
-      "lastChangedAt": "2026-12-05T09:03:39.529Z"
+      "lastChangedAt": "2026-12-06T08:52:28.120Z"
     },
     "https://developers.openai.com/codex/": {
       "hash": "fcb6bb1686e32cf60fd2ef480473d95588c9fecc266f702fc0fdcedfd2b13fc2",
       "title": "ChatGPT | ChatGPT Learn",
       "finalUrl": "https://learn.chatgpt.com/docs",
-      "checkedAt": "2026-12-05T09:03:39.822Z",
+      "checkedAt": "2026-12-06T08:52:28.287Z",
       "firstSeenAt": "2026-11-11T04:08:41.686Z",
       "lastChangedAt": "2026-12-05T09:03:39.822Z"
     }
   },
-  "lastRunAt": "2026-12-05T09:03:40.246Z"
+  "lastRunAt": "2026-12-06T08:52:28.666Z"
 }
