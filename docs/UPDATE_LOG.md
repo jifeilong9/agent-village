@@ -797,3 +797,39 @@
 - **Antigravity** · codelab: Google Antigravity-এর ব্যবহার শুরু করা | Google Codelabs সরাসরি আসল কন্টেন্টে যান / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt 
 - **Claude Code** · docs: Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content A
 
+## 2026-12-08T11:52:11.542Z
+
+检查 17 个来源，变化 14 个，失败 0 个。
+
+| Agent | 类型 | 来源 | 变化 |
+| --- | --- | --- | --- |
+| Antigravity | site | https://antigravity.google | 内容哈希变化 |
+| Claude Code | docs | https://docs.claude.com/en/docs/claude-code/overview | 内容哈希变化 |
+| Codex | docs | https://developers.openai.com/codex/ | 内容哈希变化 |
+| Antigravity | docs | https://antigravity.google/docs | 内容哈希变化 |
+| Codex | repo | https://github.com/openai/codex | 内容哈希变化 |
+| Pi | docs | https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent/docs | 内容哈希变化 |
+| DeepSeek Harness | repo | https://github.com/deepseek-ai/deepseek-harness | 内容哈希变化 |
+| Claude Code | repo | https://github.com/anthropics/claude-code | 内容哈希变化 |
+| Pi | repo | https://github.com/badlogic/pi-mono | 内容哈希变化 |
+| Pi | docs | https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/README.md | 内容哈希变化 |
+| Codex | changelog | https://github.com/openai/codex/releases | 内容哈希变化 |
+| Antigravity | codelab | https://codelabs.developers.google.com/getting-started-google-antigravity | 内容哈希变化 |
+| DeepSeek Harness | changelog | https://github.com/deepseek-ai/deepseek-harness/releases | 内容哈希变化 |
+| Claude Code | changelog | https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md | 内容哈希变化 |
+
+- **Antigravity** · site: Google Antigravity — Gemini AI Agent Platform for Coding, IDE, CLI &amp; Work all) --> Copy logo as SVG Copied! Press guidelines Products Use cases Pricing Enterprise Resources Open web app Web app Do
+- **Claude Code** · docs: Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content A
+- **Codex** · docs: ChatGPT | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT 
+- **Antigravity** · docs: all) --> Get started | Google Antigravity Docs Skip to content Google Antigravity Docs Search docs... ⌘K ? ESC Cancel All App × CLI × Commands × IDEs × Learn × SDK × Blog × Releases × Explore Antigrav
+- **Codex** · repo: GitHub - openai/codex: Lightweight coding agent that runs in your terminal · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration 
+- **Pi** · docs: pi/packages/coding-agent/docs at main · earendil-works/pi · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding
+- **DeepSeek Harness** · repo: GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collabor
+- **Claude Code** · repo: GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex 
+- **Pi** · repo: GitHub - earendil-works/pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code revi
+- **Pi** · docs: pi/packages/coding-agent/README.md at main · earendil-works/pi · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI c
+- **Codex** · changelog: Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and au
+- **Antigravity** · codelab: Introdução ao Google Antigravity | Google Codelabs Ir para o conteúdo principal / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt Tü
+- **DeepSeek Harness** · changelog: Releases · deepseek-ai/deepseek-harness · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, 
+- **Claude Code** · changelog: claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding
+
