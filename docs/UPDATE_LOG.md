@@ -999,3 +999,31 @@
 - **Antigravity** · codelab: Getting Started with Google Antigravity | Google Codelabs Skip to main content / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt Tür
 - **DeepSeek Harness** · changelog: Releases · deepseek-ai/deepseek-harness · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, 
 
+## 2026-12-14T15:39:10.988Z
+
+检查 17 个来源，变化 10 个，失败 0 个。
+
+| Agent | 类型 | 来源 | 变化 |
+| --- | --- | --- | --- |
+| Antigravity | site | https://antigravity.google | 内容哈希变化 |
+| Claude Code | repo | https://github.com/anthropics/claude-code | 内容哈希变化 |
+| Codex | repo | https://github.com/openai/codex | 内容哈希变化 |
+| Pi | docs | https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/README.md | 内容哈希变化 |
+| DeepSeek Harness | repo | https://github.com/deepseek-ai/deepseek-harness | 内容哈希变化 |
+| Pi | docs | https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent/docs | 内容哈希变化 |
+| Pi | repo | https://github.com/badlogic/pi-mono | 内容哈希变化 |
+| Codex | changelog | https://github.com/openai/codex/releases | 内容哈希变化 |
+| Antigravity | codelab | https://codelabs.developers.google.com/getting-started-google-antigravity | 内容哈希变化 |
+| DeepSeek Harness | changelog | https://github.com/deepseek-ai/deepseek-harness/releases | 内容哈希变化 |
+
+- **Antigravity** · site: Google Antigravity — AI Agent Platform for Coding &amp; Work all) --> Copy logo as SVG Copied! Press guidelines Products Use cases Pricing Enterprise Resources Open web app Web app Download Open web a
+- **Claude Code** · repo: GitHub - anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex 
+- **Codex** · repo: GitHub - openai/codex: Lightweight coding agent that runs in your terminal · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration 
+- **Pi** · docs: pi/packages/coding-agent/README.md at main · earendil-works/pi · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI c
+- **DeepSeek Harness** · repo: GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collabor
+- **Pi** · docs: pi/packages/coding-agent/docs at main · earendil-works/pi · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding
+- **Pi** · repo: GitHub - earendil-works/pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code revi
+- **Codex** · changelog: Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and au
+- **Antigravity** · codelab: Google Antigravity-এর ব্যবহার শুরু করা | Google Codelabs সরাসরি আসল কন্টেন্টে যান / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt 
+- **DeepSeek Harness** · changelog: Releases · deepseek-ai/deepseek-harness · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, 
+
